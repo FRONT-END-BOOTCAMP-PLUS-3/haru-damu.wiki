@@ -2,7 +2,7 @@
 
 ## 📂 🍐 About Project
 - [Introduction](Home)
-- [About Project](About Project)
+- [🍐 About Project](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/%F0%9F%8D%90-About-Project)
 - [Features](Features)
 
 ## 📂 Documentation
