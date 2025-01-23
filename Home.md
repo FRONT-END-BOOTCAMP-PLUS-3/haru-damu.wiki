@@ -1,5 +1,3 @@
-# About Haru‐damu & Team
-
 ![하루담은배너](https://github.com/user-attachments/assets/5f5caad5-4c38-48a2-b2ab-e10f6ae5d0c9)
 
 **건강한 하루 식단을 위한 맞춤형 쇼핑몰**
@@ -27,26 +25,3 @@
 
 **Next.js 핵심 기능 사용 및 이해도 높이기**
 - Next.js의 SSR, SSG, API Routes, 동적 라우팅, 이미지 최적화, ISR 등의 핵심 기능을 효과적으로 적용하여 SEO 최적화, 빠른 로딩 성능, 유연한 URL 설계 등을 구현하고 이를 통해 Next.js의 기능을 깊이 이해하고 활용합니다
-
-
-## 팀 소개
-우리 모두가 팀장 같은 마음으로 책임을 다하고 서로의 성장을 응원하며 나아가는 팀입니다. 
-
-| 임 상 민 | 이 보 윤 | 박 상 민 | 김 혜 란 |
-|---------|---------|---------|--------|
-|[Github](https://github.com/smimdla0205)|[Github](https://github.com/BoyunLee)|[Github](https://github.com/sakedon2151)|[Github](https://github.com/kimmand0o0) / [Blog](https://kimmand0o0.github.io/)|
-| 팀 리더 | 엔지니어링 리더 | 기술 리더 | 프로덕트 리더 |
-| 기획 | 프로젝트 관리 | 아키텍처 설계 | 사용자 경험 이해|
-| 팀 관리 및 커뮤니케이션 | 팀 성과 분석 및 관리 | 기술적 깊이와 넓이 | 요구사항 정의 |
-
-
-## Skills
-
-- [React](https://ko.react.dev/)
-- [Next.js](https://nextjs.org/)
-- [Zustand](https://zustand-demo.pmnd.rs/)
-- [dnd-kit](https://dndkit.com/)
-- [Supabase](https://supabase.com/)
-- [React-query](https://tanstack.com/query/latest/docs/framework/react/overview)
-- [Css-modules](https://github.com/css-modules/css-modules)
-
