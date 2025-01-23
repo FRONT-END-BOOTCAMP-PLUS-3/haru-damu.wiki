@@ -38,3 +38,15 @@
 | 팀 리더 | 엔지니어링 리더 | 기술 리더 | 프로덕트 리더 |
 | 기획 | 프로젝트 관리 | 아키텍처 설계 | 사용자 경험 이해|
 | 팀 관리 및 커뮤니케이션 | 팀 성과 분석 및 관리 | 기술적 깊이와 넓이 | 요구사항 정의 |
+
+
+## Skills
+
+- [React](https://ko.react.dev/)
+- [Next.js](https://nextjs.org/)
+- [Zustand](https://zustand-demo.pmnd.rs/)
+- [dnd-kit](https://dndkit.com/)
+- [Supabase](https://supabase.com/)
+- [React-query](https://tanstack.com/query/latest/docs/framework/react/overview)
+- [Css-modules](https://github.com/css-modules/css-modules)
+
