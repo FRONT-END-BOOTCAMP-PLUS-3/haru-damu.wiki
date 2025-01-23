@@ -1,8 +1,8 @@
 # 🥳 Welcome Haru-damu
 
-## 📂 Project Overview
+## 📂 🍐 About Project
 - [Introduction](Home)
-- [Getting Started](Getting-Started)
+- [About Project](About Project)
 - [Features](Features)
 
 ## 📂 Documentation
