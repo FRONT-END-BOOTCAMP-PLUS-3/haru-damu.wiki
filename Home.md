@@ -1,4 +1,4 @@
-# Haru_Damu
+# About Haru‐damu & Team
 
 ![하루담은배너](https://github.com/user-attachments/assets/5f5caad5-4c38-48a2-b2ab-e10f6ae5d0c9)
 
