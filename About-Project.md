@@ -99,3 +99,18 @@ HARU-DAMU
     - 사용자가 구매한 상품에 리뷰 등록
     - 사용자가 구매한 상품에 리뷰 수정
     - 사용자가 구매한 상품에 리뷰 삭제
+
+## 와이어프레임
+
+[*하루 담은* 피그마 바로가기](https://www.figma.com/design/CCK5FSc2nCQPCVbTAL0WOf/%ED%95%98%EB%A3%A8%EB%8B%B4%EC%9D%80?node-id=0-1&p=f&t=eIUv1jxJbkRsSjay-0)
+
+팀원들이 동일한 컴포넌트를 활용하여 와이어 프레임 작업을 해 디자인 시스템이 체계적으로 관리되고, 협업을 원할하게 진행하였습니다.
+
+![와이어프레임](https://github.com/user-attachments/assets/8874503d-0b50-4a42-87a7-4a0d19c213e9)
+
+
+## ERD
+
+이커머스의 많은 정보를 저장하면서도, 너무 깊이가 생겨 많은 테이블 조인이 발생 않는 것을 고려하여 데이터 구조를 설계하였습니다.
+
+![ERD](https://github.com/user-attachments/assets/1a3cdba8-f326-4fc1-b009-81a8dfae00f6)
