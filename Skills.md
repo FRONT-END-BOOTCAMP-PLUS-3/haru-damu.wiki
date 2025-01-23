@@ -1,0 +1,7 @@
+- [React](https://ko.react.dev/)
+- [Next.js](https://nextjs.org/)
+- [Zustand](https://zustand-demo.pmnd.rs/)
+- [dnd-kit](https://dndkit.com/)
+- [Supabase](https://supabase.com/)
+- [React-query](https://tanstack.com/query/latest/docs/framework/react/overview)
+- [Css-modules](https://github.com/css-modules/css-modules)
