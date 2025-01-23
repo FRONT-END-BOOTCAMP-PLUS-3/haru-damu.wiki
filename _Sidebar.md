@@ -5,18 +5,15 @@
 ## 🍐 About Project
 - [Introduction](Home)
 - [Skills](Skills)
+- [Features](Features)
+- [Folder structure](Folder-structure)
+- [Project Persona](Project-Persona)
 - [ERD](ERD)
+- [Wireframe](Wireframe)
 
 ## 📂 Documentation
-- [API Reference](API-Reference)
-- [Architecture](Architecture)
-- [Deployment Guide](Deployment-Guide)
+- [Git Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Git-Convention)
+- [Code Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Code-Convention)
 
-## 📂 Guides
-- [How to Contribute](How-to-Contribute)
-- [FAQ](FAQ)
-- [Troubleshooting](Troubleshooting)
-
-## 📂 Other Links
-- [Release Notes](Release-Notes)
-- [Roadmap](Roadmap)
+## 📄 Meeting notes
+- [2025 ‐ 01 ‐ 23 (목)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-01-%E2%80%90-23-(%EB%AA%A9))
