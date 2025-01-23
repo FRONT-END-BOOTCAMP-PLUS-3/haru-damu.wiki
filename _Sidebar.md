@@ -1,9 +1,11 @@
 # 🥳 Welcome Haru-damu
 
-## 📂 🍐 About Project
+## 👥 [About Team](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/About-Team)
+
+## 🍐 About Project
 - [Introduction](Home)
-- [About Project](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/%F0%9F%8D%90-About-Project)
-- [Features](Features)
+- [Skills](Skills)
+- [ERD](ERD)
 
 ## 📂 Documentation
 - [API Reference](API-Reference)
