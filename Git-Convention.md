@@ -14,7 +14,7 @@ Prefix/기능
 |핫픽스| hotfix/{버그-내용}|
 
 
-###commit 양식
+### commit 양식
 ```
 Prefix : Commit message (한글) #이슈번호
 ```
