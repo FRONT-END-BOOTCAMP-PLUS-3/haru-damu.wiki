@@ -1,11 +1,20 @@
-### 형식
+## 형식
 
-branch 명 -> issue의 오른쪽 하단 버튼을 이용하여 생성
+### branch 명 -> issue의 오른쪽 하단 버튼을 이용하여 생성
 ```
-이슈번호-Prefix/기능
+Prefix/기능
 ```
 
-commit 양식
+|||
+|----|-----|
+|기능 개발| feature/{작업-내용} |
+|버그 수정| bugfix/{버그-내용}|
+|리팩토링| refactor/{작업-내용}|
+|릴리스 준비| release/{버전}|
+|핫픽스| hotfix/{버그-내용}|
+
+
+###commit 양식
 ```
 Prefix : Commit message (한글) #이슈번호
 ```
