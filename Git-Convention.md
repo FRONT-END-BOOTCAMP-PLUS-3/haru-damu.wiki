@@ -18,6 +18,7 @@ Prefix : Commit message (한글) #이슈번호
 |**remove**  | 파일을 삭제하는 작업만 수행한 경우 |
 |**!BREAKING CHANGE** | 커다란 API 변경의 경우 |
 |**!HOTFIX**  | 급하게 치명적인 버그를 고쳐야 하는 경우 |
+|**setting**  | vscode, prettier, eslint, tsconfig등 설정 관련 작업 |
 
 ### 규칙
 1. 깃허브 프로젝트를 칸반을 통해 태스크 관리 -> 이슈 번호 획득
