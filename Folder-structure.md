@@ -10,8 +10,8 @@ HARU-DAMU
  ┃ ┣ (auth)
  ┃ ┣ store
  ┃ ┣ Folder
- ┃ ┣ components // 페이지에서만 사용하는 컴포넌트
- ┃ ┗ page.tsx
+ ┃ ┃ ┣ components // 페이지에서만 사용하는 컴포넌트
+ ┃ ┃ ┗ page.tsx
  ┃ ┣ global-error.tsx
  ┃ ┣ layout.tsx
  ┃ ┣ not-found.tsx
