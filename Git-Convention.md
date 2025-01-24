@@ -1,6 +1,6 @@
 ### 형식
 
-branch 명
+branch 명 -> issue의 오른쪽 하단 버튼을 이용하여 생성
 ```
 이슈번호-Prefix/기능
 ```
