@@ -1,4 +1,11 @@
 ### 형식
+
+branch 명
+```
+이슈번호-Prefix/기능
+```
+
+commit 양식
 ```
 Prefix : Commit message (한글) #이슈번호
 ```
