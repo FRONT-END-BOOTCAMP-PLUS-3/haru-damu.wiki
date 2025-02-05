@@ -19,4 +19,4 @@
 - [2025 ‐ 01 ‐ 23 (목)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-01-%E2%80%90-23-(%EB%AA%A9))
 - [2025 ‐ 02 ‐ 03 (월)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-02-%E2%80%90-03-(%EC%9B%94))
 - [2025 ‐ 02 ‐ 04 (화) - 강사님 코멘트](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-02-%E2%80%90-04-(%ED%99%94))
-
+- [2025 ‐ 02 ‐ 05 (수) - 멘토링 전 회의](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-02-%E2%80%90-05-(%EC%88%98)---%EB%A9%98%ED%86%A0%EB%A7%81-%EC%A0%84-%EC%82%AC%EC%A0%84-%ED%9A%8C%EC%9D%98)
