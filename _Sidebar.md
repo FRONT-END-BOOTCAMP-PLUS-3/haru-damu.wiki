@@ -16,6 +16,7 @@
 - [Code Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Code-Convention)
 
 ## 🔥 Trouble Shooting
+- [🛠 모달 뒤의 스크롤 방지](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/%F0%9F%9B%A0-%EB%AA%A8%EB%8B%AC-%EB%92%A4%EC%9D%98-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%B0%A9%EC%A7%80)
 
 ## 📄 Meeting notes
 - [2025 ‐ 01 ‐ 23 (목)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-01-%E2%80%90-23-(%EB%AA%A9))
