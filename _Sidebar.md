@@ -20,6 +20,7 @@
 - [Zustand를 use_store로 중앙 집중식 상태 관리](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Zustand%EB%A5%BC-use_store%EB%A1%9C-%EC%A4%91%EC%95%99-%EC%A7%91%EC%A4%91%EC%8B%9D-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
 - [next image와 blur_image를 이용한 이미지 최적화](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/next-image%EC%99%80-blur_image%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [scrollY를 이용한 헤더 축소로 사용자 경험 강화](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/scrollY%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%97%A4%EB%8D%94-%EC%B6%95%EC%86%8C%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%BD%ED%97%98-%EA%B0%95%ED%99%94)
+- [Direction을 통한 dnd관리](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Direction%EC%9D%84-%ED%86%B5%ED%95%9C-dnd%EA%B4%80%EB%A6%AC)
 
 ## 🛠 Trouble Shooting
 - [모달 뒤의 스크롤 방지](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/%F0%9F%9B%A0-%EB%AA%A8%EB%8B%AC-%EB%92%A4%EC%9D%98-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%B0%A9%EC%A7%80)
