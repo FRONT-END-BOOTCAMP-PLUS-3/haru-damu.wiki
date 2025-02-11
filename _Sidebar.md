@@ -15,6 +15,8 @@
 - [Git Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Git-Convention)
 - [Code Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/Code-Convention)
 
+## 🔥 Trouble Shooting
+
 ## 📄 Meeting notes
 - [2025 ‐ 01 ‐ 23 (목)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-01-%E2%80%90-23-(%EB%AA%A9))
 - [2025 ‐ 02 ‐ 03 (월)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/haru-damu/wiki/2025-%E2%80%90-02-%E2%80%90-03-(%EC%9B%94))
