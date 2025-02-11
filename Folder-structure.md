@@ -31,3 +31,16 @@ HARU-DAMU
  ┣ styles
  ┣ utils
 ```
+
+```typescript
+// 프론트와 만나는 부분
+application / usecases / [service] / dto / **_dto.ts
+application / usecases / [service] / **_usecase.ts
+
+// infrastructure / repositories 의 interface만 정의
+domain / entities / **.ts 
+domain / repositories / **_repository.ts 
+
+// 실제 DB의 쿼리문 작성
+infrastructure / repositories / sb_**repository.ts
+```
