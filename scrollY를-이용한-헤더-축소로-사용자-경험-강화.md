@@ -36,3 +36,16 @@ const handleScroll = useCallback(() => {
 ### 최적화:
 - `useCallback`을 사용하여 `handleScroll` 함수가 불필요하게 재생성되지 않도록 최적화합니다.
 - 의존성 배열에 `setIsShrunk`를 넣어 상태 변경 함수만 변경될 때만 함수가 새로 생성되게 하여 성능을 향상시킵니다.
+
+## 2. 헤더 스타일링 (CSS)
+
+```css
+header {
+  position: relative; /* 기본적인 상대 위치 지정 */
+  z-index: 999; /* 다른 요소들 위로 헤더를 올리기 위해 z-index 설정 */
+}
+```
+
+### 핵심 기능:
+- 헤더에 `position: relative`를 적용하여 기본적인 레이아웃 흐름에 맞춰 배치합니다.
+- `z-index: 999`를 설정하여 다른 요소들 위에 헤더가 표시되도록 만듭니다. 특히 `position: fixed`나 `absolute`와 같은 특성이 적용된 요소들이 있을 때 유용합니다.
