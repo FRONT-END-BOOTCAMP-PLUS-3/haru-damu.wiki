@@ -9,16 +9,30 @@
 ![Feb-11-2025 22-58-53](https://github.com/user-attachments/assets/92d628d9-356a-4392-a3d5-2794ac9a1a55)
 
 ```typescript
-  const handleScroll = useCallback(() => {
-    const y = window.scrollY;
+const handleScroll = useCallback(() => {
+  const HEADER_HEIGHT = 20; // 축소된 헤더 높이
+  // .nav 클래스의 fixed 속성 때문에 20 설정
+  const y = window.scrollY;
 
-    if (y > 200) return;
+  if (y <= 100 - HEADER_HEIGHT) {
+    setIsShrunk(false); // 스크롤이 맨 위 근처면 원래 크기로 복구
+  } else if (y > 100) {
+    setIsShrunk(true); // 100px 이상 스크롤 시 축소 유지
+  }
+}, [setIsShrunk]);
 
-    setIsShrunk(y > 100);
-  }, []);
-
-  useEffect(() => {
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [handleScroll]);
+// useCallback을 사용해 handleScroll 함수 재생성을 방지하고 성능 최적화
 ```
+
+## 1. 스크롤 이벤트 처리 (`handleScroll` 함수)
+
+### 핵심 기능:
+- 사용자가 스크롤을 내릴 때 헤더의 크기를 동적으로 변경합니다.
+- 헤더 크기를 20px로 축소시키고, 스크롤 위치에 따라 헤더의 상태(`isShrunk`)를 변경하여 자연스러운 UI를 구현합니다.
+
+### 스크롤 처리:
+- 스크롤 위치가 `100px - HEADER_HEIGHT` 이하일 때는 헤더를 원래 크기로 복구하고, `100px` 이상이면 헤더를 축소된 상태로 유지합니다.
+
+### 최적화:
+- `useCallback`을 사용하여 `handleScroll` 함수가 불필요하게 재생성되지 않도록 최적화합니다.
+- 의존성 배열에 `setIsShrunk`를 넣어 상태 변경 함수만 변경될 때만 함수가 새로 생성되게 하여 성능을 향상시킵니다.
