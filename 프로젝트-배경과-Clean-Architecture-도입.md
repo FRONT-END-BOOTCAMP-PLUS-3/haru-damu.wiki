@@ -1,6 +1,9 @@
 ## 배경 설명
 과거에는 Java(Spring) + Next.js 조합으로 백엔드와 프론트를 분리하여 계층형 아키텍처(Layered Architecture) 기반의 도메인 주도 설계(DDD)를 적용해 개발을 진행했습니다. 이 방식은 오랜 기간 사용되어 온 익숙한 구조로, 계층별로 역할이 명확하게 구분된다는 장점이 있었습니다.
 
+[과거 프로젝트](https://github.com/kakao-traveldata-contest/mandi-backend/tree/main/src/main/java/com/tourapi/mandi)
+
+
 하지만 프로젝트를 진행하면서 몇 가지 한계를 경험했습니다.
 
 1. 계층 간 강한 의존성
